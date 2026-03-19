@@ -1,16 +1,21 @@
-# Models & Data
-data/processed/*.joblib
-data/raw/*
-models/*.joblib
-*.db
-*.csv
+# Keep the 'models' folder structure, but ignore all .joblib files anywhere
+**/models/*.joblib
 
-scripts/database/__pycache__
-scripts/machinelearning/preprocessing/__pycache__
+# Keep the 'raw' folder structure, but ignore all images/files in the subfolders
+data/raw/test/*
+data/raw/train/*
+data/raw/val/*
+
+# Ignore processed data files
+# data/processed/*.pkl
+data/processed/*.joblib
+
+# Ignore the database
+*.db
 
 # Python & Environments
-__pycache__/
-.venv/
+**/__pycache__/
 myvenv/
+.venv/
 .python-version
 uv.lock
