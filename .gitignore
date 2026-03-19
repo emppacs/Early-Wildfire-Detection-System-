@@ -1,0 +1,16 @@
+# Models & Data
+data/processed/*.joblib
+data/raw/*
+models/*.joblib
+*.db
+*.csv
+
+scripts/database/__pycache__
+scripts/machinelearning/preprocessing/__pycache__
+
+# Python & Environments
+__pycache__/
+.venv/
+myvenv/
+.python-version
+uv.lock
